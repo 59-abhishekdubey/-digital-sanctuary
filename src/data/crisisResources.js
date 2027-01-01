@@ -1,0 +1,72 @@
+/**
+ * Verified 24/7 crisis support resources (India + International).
+ * Always rendered as direct, user-initiated tel:/https: links with zero tracking.
+ */
+export const CRISIS_RESOURCES = [
+  {
+    region: 'India',
+    name: 'Tele-MANAS (Govt. of India)',
+    number: '14416',
+    altNumber: '1-800-891-4416',
+    tel: 'tel:14416',
+    altTel: 'tel:18008914416',
+    hours: '24/7 · Free · Multilingual',
+    description: 'National tele-mental health support connecting callers to trained counselors.',
+    primary: true,
+  },
+  {
+    region: 'India',
+    name: 'KIRAN Mental Health Helpline',
+    number: '1800-599-0019',
+    tel: 'tel:18005990019',
+    hours: '24/7 · Free · Toll-free',
+    description: 'Government helpline offering early screening, first-aid, and psychological support.',
+    primary: true,
+  },
+  {
+    region: 'India',
+    name: 'iCall (TISS)',
+    number: '9152987821',
+    tel: 'tel:9152987821',
+    hours: 'Mon–Sat · 8 AM–10 PM IST',
+    description: 'Confidential psychosocial helpline run by Tata Institute of Social Sciences.',
+    primary: false,
+  },
+  {
+    region: 'India (Emergency)',
+    name: 'National Emergency Response',
+    number: '112',
+    tel: 'tel:112',
+    hours: '24/7 · Immediate emergency',
+    description: 'For immediate physical safety emergencies in India.',
+    primary: false,
+  },
+  {
+    region: 'US & Canada',
+    name: '988 Suicide & Crisis Lifeline',
+    number: '988',
+    tel: 'tel:988',
+    hours: '24/7 · Call or text · Free',
+    description: 'Confidential crisis support across the United States and Canada.',
+    primary: false,
+  },
+  {
+    region: 'United Kingdom',
+    name: 'Samaritans / NHS 111',
+    number: '116 123',
+    altNumber: '111',
+    tel: 'tel:116123',
+    altTel: 'tel:111',
+    hours: '24/7 · Free',
+    description: 'Call Samaritans (116 123) or NHS mental health support (111 option 2).',
+    primary: false,
+  },
+  {
+    region: 'Worldwide',
+    name: 'Find A Helpline',
+    url: 'https://findahelpline.com/',
+    hours: 'Directory across 130+ countries',
+    description: 'Free, confidential local crisis lines and chat services outside the regions above.',
+    primary: false,
+  },
+];

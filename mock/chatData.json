@@ -1,0 +1,12 @@
+[
+     {
+        "id": 1,
+        "text": "Hi, I'm feeling a bit stressed today.",
+        "isUser": true
+      },
+    {
+         "id": 2,
+         "text": "I'm sorry to hear that. What's on your mind?",
+         "isUser": false 
+    }
+]
